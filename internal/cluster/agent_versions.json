@@ -1,0 +1,25 @@
+[
+  {
+    "version": "dev",
+    "released_at": "2026-04-10",
+    "features": [
+      "cluster usage/traffic/graph",
+      "kvm top static spec",
+      "telegram graph sendPhoto fallback"
+    ]
+  },
+  {
+    "version": "dev-2026.04.17",
+    "released_at": "2026-04-17",
+    "features": [
+      "cluster p95 by interface",
+      "cluster tag + kvm tag",
+      "cluster vm alert-rules",
+      "cluster drift",
+      "cluster runbook",
+      "cluster scheduler",
+      "cluster change-history",
+      "cluster report export"
+    ]
+  }
+]
