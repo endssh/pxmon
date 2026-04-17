@@ -19,7 +19,6 @@ import (
 	"strconv"
 	"strings"
 	"sync"
-	"syscall"
 	"time"
 )
 
@@ -574,13 +573,10 @@ func readDiskStats() []DiskStats {
 		}
 		seen[m.MountPoint] = struct{}{}
 
-		var fs syscall.Statfs_t
-		if err := syscall.Statfs(m.MountPoint, &fs); err != nil {
+		total, free, err := statfsUsage(m.MountPoint)
+		if err != nil {
 			continue
 		}
-
-		total := fs.Blocks * uint64(fs.Bsize)
-		free := fs.Bavail * uint64(fs.Bsize)
 		used := uint64(0)
 		if total > free {
 			used = total - free
