@@ -1,5 +1,8 @@
 # PXmon
 
+> First public version: this is the first release of PXmon.
+> Have an idea or feature request? Join our community: https://discord.gg/zKa7qvQbtW
+
 PXmon (Phylex Monitor) is a terminal-first SSH cluster manager and monitoring tool with a built-in TUI, agent bootstrap flow, alerting, reporting, backups, and runbook/scheduler automation.
 
 ## Highlights
